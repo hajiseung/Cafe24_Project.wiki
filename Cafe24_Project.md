@@ -1,8 +1,7 @@
 # 사용자 FlowChart
 ![flowChart](https://user-images.githubusercontent.com/42989025/60662733-25542580-9e98-11e9-921a-85c8d0b1ecd1.jpg)
 - - -
-[google][id]
-[id]: www.google.com "구글"
+www.google.com 
 
 ##### 사용자가 쇼핑몰에 접속
 - 선 로그인 후 검색 경우
