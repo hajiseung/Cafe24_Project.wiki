@@ -29,7 +29,8 @@
 4. 재고관리
 - - -
 ## DB 관계도
-![exerd](https://user-images.githubusercontent.com/42989025/60718535-dd98d100-9f5f-11e9-9a28-cb91386bd02b.JPG)
+![exerd](https://user-images.githubusercontent.com/42989025/60721078-bd6d1000-9f67-11e9-84a7-5a26b52a078a.JPG)
+
 
 #### 비밀번호
 **SHA-256 알고리즘 사용 이유**
