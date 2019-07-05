@@ -1,7 +1,9 @@
 # 사용자 FlowChart
 ![flowChart](https://user-images.githubusercontent.com/42989025/60662733-25542580-9e98-11e9-921a-85c8d0b1ecd1.jpg)
 - - -
-[링크](www.naver.com)
+[google][id]
+[id]: www.google.com "구글"
+
 ##### 사용자가 쇼핑몰에 접속
 - 선 로그인 후 검색 경우
     1. 로그인 버튼 클릭하면 로그인 폼 페이지 이동(회원가입/로그인/비회원접속)
