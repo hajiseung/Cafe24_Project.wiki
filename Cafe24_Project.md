@@ -29,7 +29,8 @@
 4. 재고관리
 - - -
 ## DB 관계도
-![exerd](https://user-images.githubusercontent.com/42989025/60706601-ca2c3c80-9f44-11e9-9f3c-85267495d0ca.JPG)
+![exerd](https://user-images.githubusercontent.com/42989025/60709793-39f1f580-9f4c-11e9-92ee-38b6ee46867c.JPG)
+
 
 
 #### 비밀번호
